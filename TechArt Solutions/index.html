@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechArt Solutions | Ваш надійний ІТ-партнер</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="TechArt Solutions Logo">
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">Про нас</a></li>
+                    <li><a href="#services">Послуги</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>TechArt Solutions</h1>
+            <h2>Ваш надійний ІТ-партнер для малого та середнього бізнесу</h2>
+            <p>Ми допомагаємо підприємцям вийти в онлайн-простір, уникаючи складних технічних термінів та заплутаних процесів.</p>
+            <a href="#contact" class="btn">Почати співпрацю</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Чому обирають нас?</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Ми говоримо з вами однією мовою — мовою бізнесу, а не коду. Наша мета — зробити технології вашим інструментом для росту, а не додатковою проблемою. З TechArt Solutions ви отримуєте надійного партнера, який супроводжує вас на кожному кроці онлайн-трансформації.</p>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="./about-image.jpg" alt="Команда TechArt Solutions за роботою" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-section">
+        <div class="container">
+            <h2>Як ми працюємо</h2>
+            <p>Подивіться коротке відео про те, як TechArt Solutions допомагає бізнесу рости.</p>
+            
+            <div class="local-video-wrapper">
+                <video controls>
+                    <source src="./promo.mp4" type="video/mp4">
+                    Ваш браузер не підтримує відтворення відео.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Що ми робимо</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Створення сайтів</h3>
+                    <p>Сучасні, швидкі та зрозумілі сайти, які приводять клієнтів.</p>
+                </div>
+                <div class="service-card">
+                    <h3>ІТ-підтримка</h3>
+                    <p>Налаштування та супровід вашої техніки і програмного забезпечення.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Хмарні рішення</h3>
+                    <p>Безпечне зберігання даних та організація віддаленої роботи команди.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Готові вийти в онлайн?</h2>
+            <p>Залиште заявку, і ми зв'яжемося з вами для простої та зрозумілої консультації.</p>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Ваше ім'я" required>
+                <input type="tel" id="phone" placeholder="Ваш телефон" required>
+                <button type="submit" class="btn">Залишити заявку</button>
+            </form>
+            <div id="formMessage" class="hidden">Дякуємо! Ми скоро зателефонуємо вам.</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 TechArt Solutions. Всі права захищено.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+/* Базові налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9fbfd;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Кольори бренду */
+:root {
+    --primary-blue: #0A4A9A; /* Темний з логотипа */
+    --light-blue: #7CBEEB;   /* Світлий з логотипа */
+    --accent: #f2f2f2;
+}
+
+/* Шапка */
+header {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo img {
+    height: 50px; /* Висота логотипа */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--primary-blue);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--light-blue);
+}
+
+/* Головний екран */
+.hero {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #1a237e 100%);
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: var(--light-blue);
+}
+
+.hero h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--light-blue);
+    color: #fff;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #5aa9e6;
+}
+
+/* Секції загалом */
+section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+section h2 {
+    color: var(--white);
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+/* Про нас */
+.about p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* Послуги */
+.services {
+    background: var(--accent);
+}
+
+.services-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    border-top: 4px solid var(--light-blue);
+}
+
+.service-card h3 {
+    color: var(--primary-blue);
+    margin-bottom: 15px;
+}
+
+/* Контакти */
+form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--light-blue);
+}
+
+.hidden {
+    display: none;
+}
+
+#formMessage {
+    margin-top: 20px;
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* Підвал */
+footer {
+    background: var(--primary-blue);
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Стилі для секції Про нас із зображенням */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+    text-align: left; /* Вирівнюємо текст по лівому краю */
+}
+
+.about-text {
+    flex: 1; /* Займає половину простору */
+    font-size: 1.1rem;
+}
+
+.about-image-wrapper {
+    flex: 1; /* Займає іншу половину */
+}
+
+.about-img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px; /* Закруглені кути */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Легка тінь */
+}
+
+/* Адаптивність для мобільних телефонів */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Стилі для власного відео */
+.local-video-wrapper {
+    max-width: 800px; /* Максимальна ширина відео */
+    margin: 40px auto 0; /* Вирівнювання по центру */
+    border-radius: 12px; /* Закруглені кути контейнера */
+    overflow: hidden; /* Обрізає краї відео, щоб кути залишалися круглими */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* Легка тінь */
+}
+
+.local-video-wrapper video {
+    width: 100%; /* Відео займає всю ширину контейнера */
+    display: block; /* Прибирає непотрібний відступ під відео */
+    background-color: #000; /* Чорний фон, поки відео завантажується */
+}
